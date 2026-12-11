@@ -13,7 +13,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -40,7 +40,7 @@ public class ShipWheels implements ModInitializer {
             ShipWheelBlock block = Registry.register(BuiltInRegistries.BLOCK, blockKey, new ShipWheelBlock(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.WOOD)
                     .strength(1.5F)
-                    .sound(wood.equals("crimson") || wood.equals("warped") ? SoundType.NETHER_WOOD : SoundType.WOOD)
+                    .sound(wood.equals("crimson") || wood.equals("warped") ? BlockSoundSets.NETHER_WOOD : BlockSoundSets.WOOD)
                     .noOcclusion()
                     .setId(blockKey)));
             ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, id(name));

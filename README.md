@@ -3,7 +3,7 @@
 Decorative ship's wheels in every wood. Just the wheel: no ship physics, nothing that
 turns your build into a boat.
 
-Fabric mod for Minecraft 26.3. Needs Fabric API. Install on the server and every client.
+Fabric mod for Minecraft 26.4. Needs Fabric API. Install on the server and every client.
 
 - **Craft:** 4 sticks around 1 plank (a plus shape) makes a wheel of that wood. Oak, spruce,
   birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, poplar, bamboo, crimson and
